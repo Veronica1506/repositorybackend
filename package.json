@@ -1,0 +1,18 @@
+{
+  "name": "desplegando-js",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "Veronica1506 <veronica.ccarita@tecsup.edu.pe>",
+  "license": "MIT",
+  "private": false,
+
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  
+  "devDependencies": {
+    "dotenv": "^17.4.2",
+    "nodemon": "^3.1.14"
+  }
+}
